@@ -16,6 +16,14 @@ crash.*.log
 *.tfvars
 *.tfvars.json
 
+# Variables
+*.tfvars
+*.tfvars.json
+
+# CLI config
+.terraformrc
+terraform.rc
+
 # Ignore override files as they are usually used to override resources locally and so
 # are not checked in
 override.tf
