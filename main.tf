@@ -104,9 +104,9 @@ resource "aws_network_interface" "web-server-mac" {
 
 resource "aws_eip" "two" {
   domain                    = "vpc"
-  network_interface         = aws_network_interface.web-server-mac.id
+  network_interface         = aws_network_interface.web_nic.id
   associate_with_private_ip = "10.0.1.50"
-  depends_on                = [aws_internet_gateway.gw, aws_instance.web-server-instance]
+  depends_on                = [aws_internet_gateway.gw, aws_instance.web]
 }
 
 # Creating Ubuntu server and install enable apache2
